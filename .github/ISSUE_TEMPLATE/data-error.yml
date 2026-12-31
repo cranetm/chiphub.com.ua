@@ -1,0 +1,18 @@
+name: Помилка в даних
+description: Неправильна ціна, наявність, виробник чи категорія
+title: "Помилка: "
+labels: ["дані"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Сторінка на ChipHub
+      placeholder: https://chiphub.com.ua/part/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Що не так і як має бути
+    validations:
+      required: true

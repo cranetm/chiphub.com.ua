@@ -1,0 +1,21 @@
+name: Додати магазин
+description: Запропонувати магазин радіодеталей, який варто додати в ChipHub
+title: "Магазин: "
+labels: ["магазин"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Адреса магазину
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: cities
+    attributes:
+      label: Міста зі складом або самовивозом
+  - type: textarea
+    id: notes
+    attributes:
+      label: Що ще варто знати
+      description: Наприклад, чим магазин особливий або чи ви його представник.
